@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Product Management Table</title>
+  <style>
+    body {
+      background-color: #fdf6f0;
+      font-family: Arial, sans-serif;
+    }
+
+    p {
+      margin-left: 20px;
+      color: #444;
+    }
+
+    .header {
+      width: 95%;
+      margin: auto;
+      margin-top: 20px;
+      padding: 15px;
+      background-color: #a8dadc;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .header h2 {
+      margin: 0;
+      color: #1d3557;
+    }
+
+    .create-btn {
+      background-color: #2a9d8f;
+      color: white;
+      border: none;
+      padding: 8px 14px;
+      border-radius: 5px;
+      cursor: pointer;
+    }
+
+    .search-box {
+      padding: 8px;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+      width: 200px;
+    }
+
+    table {
+      margin: auto;
+      width: 95%;
+      border-collapse: collapse;
+      margin-top: 20px;
+      border: 1px solid #ccc;
+    }
+
+    th {
+      background-color: #a8dadc;
+      padding: 12px;
+      text-align: center;
+      border: 1px solid #ccc;
+      color: #222;
+    }
+
+    td {
+      border: 1px solid #ddd;
+      background-color: #fff;
+      color: #333;
+      text-align: center;
+      padding: 10px;
+    }
+
+    td img {
+      display: block;
+      margin: auto;
+      border-radius: 6px;
+    }
+
+    .price {
+      color: #2a9d8f;
+      font-weight: bold;
+    }
+
+    .rate {
+      color: #e9c46a;
+      font-weight: bold;
+    }
+
+    button {
+      background-color: #457b9d;
+      color: white;
+      border-radius: 5px;
+      cursor: pointer;
+      border: none;
+      padding: 5px 10px;
+    }
+
+    .del {
+      background-color: #e63946;
+    }
+  </style>
+</head>
+<body>
+  <p>YOU ARE HERE > <span style="color: #457b9d;">App > Ecommerce ></span> Management</p>
+
+  <div class="header">
+    <h2>List of Products</h2>
+    <div>
+      <input type="text" class="search-box" placeholder="Search...">
+      <button class="create-btn">Create Product</button>
+    </div>
+  </div>
+
+  <table>
+    <tr>
+      <th>ID</th>
+      <th>Image</th>
+      <th>Title</th>
+      <th>Subtitle</th>
+      <th>Price($)</th>
+      <th>Rating</th>
+      <th>Actions</th>
+    </tr>
+
+    <tr>
+      <td>1</td>
+      <td><img src="https://images.unsplash.com/photo-1606813902734-1f21d664c5d3?w=100" alt="Trainers" width="60"></td>
+      <td><b>Trainers</b></td>
+      <td>Trainers in white</td>
+      <td class="price">76</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+
+    <tr>
+      <td>2</td>
+      <td><img src="https://images.unsplash.com/photo-1528701800489-20beeb7d3f5c?w=100" alt="Boots" width="60"></td>
+      <td><b>Boots</b></td>
+      <td>Trainers in blue</td>
+      <td class="price">45</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+
+    <tr>
+      <td>3</td>
+      <td><img src="https://images.unsplash.com/photo-1542-7eec264c27ff?=w100" alt="Sandals" width="60"></td>
+      <td><b>Flat Sandals</b></td>
+      <td>Trainers in white</td>
+      <td class="price">55</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+
+    <tr>
+      <td>4</td>
+      <td><img src="https://images.unsplash.com/photo-1606813902486-6c0fba07f92f?w=100" alt="Red Trainers" width="60"></td>
+      <td><b>Trainers</b></td>
+      <td>Trainers in red</td>
+      <td class="price">76</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+
+    <tr>
+      <td>5</td>
+      <td><img src="https://images.unsplash.com/photo-1582582423819-94b77e0a49d7?w=100" alt="Blue Boots" width="60"></td>
+      <td><b>Boots</b></td>
+      <td>Trainers in blue</td>
+      <td class="price">45</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+
+    <tr>
+      <td>6</td>
+      <td><img src="https://images.unsplash.com/photo-1618354694489-8901a5fd3e31?w=100" alt="White Shoes" width="60"></td>
+      <td><b>Flat Sandals</b></td>
+      <td>Trainers in white</td>
+      <td class="price">55</td>
+      <td class="rate">4.6 ⭐</td>
+      <td><button>Edit</button> <button class="del">Delete</button></td>
+    </tr>
+  </table>
+</body>
+</html>

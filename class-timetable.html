@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Class Work Time Table</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: white;
+        }
+
+        h2 {
+            text-align: center;
+            margin: 5px 0;
+            font-weight: bold;
+        }
+
+        h3 {
+            text-align: center;
+            margin: 5px 0;
+            font-weight: bold;
+
+        }
+
+        p {
+            margin: 5px 0;
+        }
+
+        .top-row {
+            display: flex;
+            justify-content: space-between;
+            font-weight: bold;
+            margin-bottom: 5px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            border: 2px solid #000;
+        }
+
+        table,
+        th,
+        td {
+            border: 1px solid #000;
+        }
+
+        th,
+        td {
+            text-align: center;
+            padding: 8px;
+        }
+
+        th {
+            background-color: #767171;
+            color: black;
+            font-weight: bold;
+        }
+
+        .lunch {
+            writing-mode: vertical-rl;
+            transform: rotate(180deg);
+            background-color: #d9d9d9;
+            font-weight: bold;
+        }
+
+        .break {
+            background-color: #d9d9d9;
+            font-weight: bold;
+        }
+
+        .subject-table {
+            margin-top: 20px;
+            border: 2px solid #000;
+        }
+
+        .subject-table th {
+            background-color: #767171;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h2>SCHOOL OF COMPUTING</h2>
+    <h3 style="text-decoration: underline;">DEPARTMENT OF DATA SCIENCE</h3>
+    <h3 style="text-decoration: underline;">CLASS WORK TIME TABLE (2025-26)</h3>
+    <h3>V Semester (DS-2)</h3>
+    <div class="top-row">
+        <span>Room No.: 611</span>
+        <span>W.E.F.: 28.07.2025</span>
+    </div>
+
+
+
+    <table>
+        <tr>
+            <th>DAY / HR</th>
+            <th>11:10 AM TO 12:05 PM</th>
+            <th>12:05 PM TO 12:50 PM</th>
+            <th class="lunch" rowspan="6" style=" background-color: #767171;">LUNCH BREAK</th>
+            <th>02:15 PM TO 03:10 PM</th>
+            <th>03:10 PM TO 04:05 PM</th>
+            <th class="break" rowspan="6" style=" background-color: #767171;">BREAK</th>
+            <th>04:15 PM TO 05:10 PM</th>
+            <th>05:10 PM TO 06:05 PM</th>
+        </tr>
+        <tr>
+            <td style=" background-color: #767171;">MON</td>
+            <td>DM</td>
+            <td>WT</td>
+            <td colspan="2">CP<br>Room No. 1810</td>
+            <td>LIB</td>
+            <td>CAO <bR>(MOOC)</td>
+        </tr>
+        <tr>
+            <td style=" background-color: #767171;">TUE</td>
+            <td>DM</td>
+            <td>WT</td>
+            <td colspan="2">WT LAB</td>
+            <td>ML</td>
+            <td>LIB</td>
+        </tr>
+        <tr>
+            <td style=" background-color: #767171;">WED</td>
+            <td>ML</td>
+            <td>CP<br>Room No. 1810</td>
+            <td>QAVA</td>
+            <td>QAVA</td>
+            <td>ML</td>
+            <td>CAO<bR>(MOOC)</td>
+        </tr>
+        <tr>
+            <td style=" background-color:#767171;">THU</td>
+            <td>ML</td>
+            <td>CP</td>
+            <td>QAVA</td>
+            <td>DM</td>
+            <td>CP<br>Room No. 1810</td>
+            <td>CAO<bR>(MOOC)</td>
+        </tr>
+        <tr>
+            <td style=" background-color: #767171;">FRI</td>
+            <td colspan="2">ML LAB</td>
+            <td>WT</td>
+            <td>DM</td>
+            <td colspan="2">CAO<bR>(MOOC)</td>
+        </tr>
+    </table>
+
+
+
+</body>
+
+</html>

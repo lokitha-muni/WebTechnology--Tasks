@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Document</title>
+<style>
+	*{
+	font-family: monospace;
+}
+body{
+	margin: 0;
+	font-size:16px ;
+	background-color: aliceblue;
+}
+header {
+    background-color: steelblue;
+    height: 100vh;
+    color: white;
+
+    /* Center the whole content */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+h1{
+	font-size: 50px;
+	color: steelblue;
+}
+header h1{
+	color: white;
+	margin: 0;
+}
+.button{
+	height: 40px;
+	width: 140px;
+	border: none;
+	border-radius: 10px;
+    cursor: pointer;
+    margin: 5px;
+}
+.button:hover{
+	color: white;
+	background-color: darkblue;
+}
+.button-group {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap; /* makes it responsive on small screens */
+    gap: 10px;
+    margin-top: 20px;
+}
+img{
+	height: 200px ;
+	width: 170px;
+}
+main{
+	padding: 20px;
+}
+section {
+    height: 100vh;
+    border: 1px solid grey;
+    border-radius: 15px;
+    margin-bottom: 20px;
+
+    /* Centering content */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+}
+.submit{
+	height: 40px;
+	width: 90px;
+	border-color: black;
+	border-radius: 10px;
+	cursor: pointer;
+
+}
+.submit:hover{
+	color: white;
+	background-color: steelblue;
+	cursor: pointer;
+}
+input{
+	border-radius: 5px;
+	border: 1px solid lightgray;
+	height: 25px;
+}
+footer {
+    height: 124px;
+    background-color: black;
+    color: lightgray;
+    display: flex; /* enables flexbox */
+    justify-content: center; /* horizontal centering */
+    align-items: center;     /* vertical centering */
+    text-align: center;
+}
+
+</style>
+</head>
+<body>
+	<header>
+
+		<h1>Welcome to my Portfolio</h1>
+
+        <div class="button-group">
+		<a href="">
+			<button class="button">
+			About
+		    </button>  
+		</a>
+	    <a href="">
+			<button class="button">
+			Skills
+		    </button>  
+	    </a>
+	    <a href="">
+			<button class="button">
+			Projects
+		    </button>  
+	    </a>
+	    <a href="">
+			<button class="button">
+			Contact
+		    </button>   
+	    </a>
+	</div>
+	</header>
+
+<main>
+	<section id="About">
+
+			<h1>Lokitha Muni</h1>
+
+	<img src="myimage.jpg" alt="A photo of me" width="300" height="400">
+
+		<p>
+			A 2nd-year B.Tech Software Engineering student from <em>Mohan babu university, Tirupati</em> with a passion for full-stack development and UI/UX design.
+		</p>
+		<p>
+			 Enjoys creating clean, user-focused digital experiences that blend design and functionality.
+		</p>
+		<p>
+			 Currently exploring web technologies and cloud fundamentals, hackathons, and involvement in the AWS Cloud Club.
+		</p>
+		<p>You can <strong>Click here</strong> to checkout what I have built
+		</p>
+	</section>
+
+	<section id="Skills">
+			<h1>My Skills</h1>
+	<ol>
+		<li>Java</li>
+		<li>Html</li>
+		<li>Css</li>
+		<li>UI/UX fundamentals</li>
+		<li>Java script</li>
+		<li>SQL</li>
+		<li>PLSQL</li>
+		<li>Python</li>
+	</ol>
+	</section>
+
+	<section id="Projects">
+		<h1>My Projects</h1>
+		<ul>
+	      <li>AWS-based Job Portal Website (Frontend + Lambda functions)</li>
+	      <li>DAO Voting Pattern Analyzer (Hackathon Project on Aptos)</li>
+	      <li>Campus Fest Hub (Frontend + Backend with AWS)</li>
+	      <li>UI/UX Cake Website Design (Figma)</li>
+	      <li>WhisprNote – Voice-based Journaling Website (In Progress)</li>
+  	</ul>
+	</section>
+	<section id="Contact">
+			<h1>Contact Me</h1>
+	<p>Feel free to get in touch with me using the form below:</p>
+		<form>
+
+			<label for="name">Name:</label>
+			<input type="text">
+			<br>
+
+			<label for="email">Email:</label>
+			<input type="email">
+			<br>
+
+			<b>Choose your gender:</b>
+			<input type="radio" id="male" name="gender" value="male">
+			<label for="male">Male</label>
+			<input type="radio" id="female" name="gender" value="female">
+			<label for="female">Female</label>
+			<br>
+
+			<b>Type in your interests: </b>
+			<input type="text">
+			<br>
+
+			<label for="Bio">Bio (Upto 200 characters):</label>
+			<input type="text">
+			<br>
+
+			<button type="submit" class="submit">Submit</button>
+		</form>
+
+	</section>
+
+</main>
+
+<footer>
+	<p>
+		2025 &copy My Portfolio
+	</p>
+</footer>
+
+
+</body>
+</html>

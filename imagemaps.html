@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Image Map with JavaScript</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      text-align: center;
+    }
+    #info {
+      margin-top: 20px;
+      font-weight: bold;
+      color: darkblue;
+    }
+  </style>
+</head>
+<body>
+
+  <h2>Image Map Example</h2>
+  <p>Click on the regions in the image</p>
+
+  <!-- Image with clickable areas -->
+  <img src="https://upload.wikimedia.org/wikipedia/commons/3/3c/Shaki_waterfall.jpg" 
+       alt="Nature" usemap="#naturemap" width="400" height="250">
+
+  <!-- Define clickable areas -->
+  <map name="naturemap">
+    <area shape="rect" coords="0,0,200,125" href="#" alt="Top Left" onclick="showInfo('You clicked Top Left!')">
+    <area shape="rect" coords="200,0,400,125" href="#" alt="Top Right" onclick="showInfo('You clicked Top Right!')">
+    <area shape="rect" coords="0,125,200,250" href="#" alt="Bottom Left" onclick="showInfo('You clicked Bottom Left!')">
+    <area shape="rect" coords="200,125,400,250" href="#" alt="Bottom Right" onclick="showInfo('You clicked Bottom Right!')">
+  </map>
+
+  <div id="info">Click on the image above to see the result.</div>
+
+  <script>
+    function showInfo(message) {
+      document.getElementById("info").textContent = message;
+    }
+  </script>
+
+</body>
+</html>
